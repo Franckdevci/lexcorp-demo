@@ -11,18 +11,27 @@ export default function HomePage() {
         </p>
       </section>
 
-      {/* Services Section — text left, image right */}
-      <section className="max-w-[1128px] mx-auto px-6 pb-16 flex flex-col md:flex-row items-start gap-16">
+      {/* Standalone text section */}
+      <section className="max-w-[1128px] mx-auto px-6 pb-8">
         <p className="text-[12px] text-black leading-normal md:max-w-[518px]">
           At LexCorp, we are dedicated to providing innovative solutions and services that empower
           our clients to achieve their business goals. With a focus on excellence and a commitment
           to customer satisfaction, we strive to be a trusted partner in your success.
         </p>
+      </section>
+
+      {/* Services Section — image left, text right */}
+      <section className="max-w-[1128px] mx-auto px-6 pb-16 flex flex-col md:flex-row items-start gap-[105px]">
         <div className="flex-shrink-0 w-full md:w-[336px] h-[200px] bg-[#d9d9de] flex items-center justify-center">
           <div className="bg-[#b2b2ba] rounded-[12px] size-12 flex items-center justify-center">
             <span className="text-[22px]">📷</span>
           </div>
         </div>
+        <p className="text-[12px] text-black leading-normal md:max-w-[518px]">
+          At LexCorp, we are dedicated to providing innovative solutions and services that empower
+          our clients to achieve their business goals. With a focus on excellence and a commitment
+          to customer satisfaction, we strive to be a trusted partner in your success.
+        </p>
       </section>
 
       {/* News Section */}
