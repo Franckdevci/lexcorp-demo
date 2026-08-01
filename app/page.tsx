@@ -2,7 +2,7 @@ export default function HomePage() {
   return (
     <main className="min-h-screen bg-white">
       {/* Hero Section — image left, text right */}
-      <section className="max-w-[1128px] mx-auto px-6 pt-[86px] pb-16 flex flex-col md:flex-row items-start gap-[58px]">
+      <section className="max-w-[1128px] mx-auto px-6 pt-[86px] pb-16 flex flex-col md:flex-row items-center gap-[58px]">
         <div className="flex-shrink-0 w-full md:w-[523px] h-[229px] bg-[#d9d9d9]" />
         <p className="text-[12px] text-black leading-normal md:max-w-[518px]">
           At LexCorp, we are dedicated to providing innovative solutions and services that empower
